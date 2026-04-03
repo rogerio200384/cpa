@@ -1,0 +1,142 @@
+[
+  {
+    "question": "Um cliente de 30 anos, declaração completa de IR, horizonte de 30 anos. Qual a recomendação de previdência?",
+    "options": ["PGBL com tabela regressiva.", "VGBL com tabela progressiva.", "CDB pós-fixado.", "PGBL com tabela progressiva."],
+    "correctIndex": 0,
+    "category": "Previdência",
+    "explanation": "O PGBL permite deduzir 12% da renda bruta e a tabela regressiva é a mais eficiente para prazos acima de 10 anos."
+  },
+  {
+    "question": "No novo modelo ANBIMA, um profissional com certificação CPA (nível básico) pode:",
+    "options": ["Gerir fundos de pensão.", "Atuar na prospecção e venda de produtos básicos.", "Fazer assessoria Private.", "Substituir consultor CVM."],
+    "correctIndex": 1,
+    "category": "Certificação",
+    "explanation": "A nova CPA foca no atendimento comercial e prospecção de produtos de varejo."
+  },
+  {
+    "question": "O 'Come-Cotas' incide sobre quais tipos de fundos?",
+    "options": ["Ações e Renda Fixa.", "Ações e Cambiais.", "Renda Fixa e Multimercados.", "Apenas Fundos de Pensão."],
+    "correctIndex": 2,
+    "category": "Fundos",
+    "explanation": "Fundos de Ações são isentos de Come-Cotas; a antecipação ocorre em Renda Fixa e Multimercados."
+  },
+  {
+    "question": "Qual o prazo para o IOF zerar em aplicações de Renda Fixa?",
+    "options": ["15 dias.", "30 dias.", "60 dias.", "90 dias."],
+    "correctIndex": 1,
+    "category": "Tributação",
+    "explanation": "O IOF segue uma tabela regressiva que chega a zero no 30º dia."
+  },
+  {
+    "question": "A marcação a mercado (MTM) serve para:",
+    "options": ["Garantir lucro ao investidor.", "Evitar a transferência de riqueza entre cotistas.", "Aumentar a taxa de administração.", "Diminuir o risco de crédito."],
+    "correctIndex": 1,
+    "category": "Fundos",
+    "explanation": "A MTM precifica os ativos pelo valor de saída, garantindo que quem entra ou sai do fundo o faça pelo preço justo."
+  },
+  {
+    "question": "O Copom (Comitê de Política Monetária) define a meta de qual taxa?",
+    "options": ["Taxa CDI.", "Taxa Selic.", "Taxa de Câmbio.", "Taxa de Inflação."],
+    "correctIndex": 1,
+    "category": "Economia",
+    "explanation": "O Copom se reúne a cada 45 dias para definir a meta da Taxa Selic Over."
+  },
+  {
+    "question": "Investidor PF vende R$ 15 mil em ações com lucro em Jan e R$ 25 mil em Fev. Como fica o IR?",
+    "options": ["Isento em ambos.", "Tributado em ambos.", "Isento em Jan e tributado em Fev.", "Tributado apenas se for Day Trade."],
+    "correctIndex": 2,
+    "category": "Renda Variável",
+    "explanation": "A isenção de IR para ações vale para vendas de até R$ 20 mil mensais no mercado à vista."
+  },
+  {
+    "question": "O Fundo Garantidor de Crédito (FGC) cobre qual destes ativos?",
+    "options": ["Debêntures.", "CDB.", "Fundos de Investimento.", "Ações."],
+    "correctIndex": 1,
+    "category": "Renda Fixa",
+    "explanation": "O FGC garante depósitos em conta corrente, poupança, CDB, LCI e LCA até R$ 250 mil."
+  },
+  {
+    "question": "A política de 'Conheça seu Cliente' (KYC) visa prevenir:",
+    "options": ["Perda de rentabilidade.", "Lavagem de dinheiro e financiamento ao terrorismo.", "Risco de mercado.", "Inadimplência bancária."],
+    "correctIndex": 1,
+    "category": "Ética/PLD",
+    "explanation": "KYC é pilar fundamental da Prevenção à Lavagem de Dinheiro (PLD)."
+  },
+  {
+    "question": "Um título 'IPCA + 5%' garante ao investidor:",
+    "options": ["Rentabilidade nominal de 5%.", "Rentabilidade real de 5%.", "Proteção contra deflação apenas.", "Retorno fixo sem risco."],
+    "correctIndex": 1,
+    "category": "Renda Fixa",
+    "explanation": "Títulos atrelados ao IPCA garantem a variação da inflação mais uma taxa fixa (ganho real)."
+  },
+  {
+    "question": "A 'Duration' de um título de renda fixa mede:",
+    "options": ["O prazo de vencimento final.", "A sensibilidade do preço do título às variações nos juros.", "A taxa de retorno esperada.", "O risco de crédito do emissor."],
+    "correctIndex": 1,
+    "category": "Renda Fixa",
+    "explanation": "Quanto maior a duration, maior a oscilação do preço do título perante mudanças na Selic."
+  },
+  {
+    "question": "Em um VGBL, no momento do resgate, o IR incide sobre:",
+    "options": ["O valor total resgatado.", "Apenas sobre os rendimentos.", "Apenas sobre o capital aportado.", "O valor excedente a R$ 100 mil."],
+    "correctIndex": 1,
+    "category": "Previdência",
+    "explanation": "VGBL tributa apenas o lucro; PGBL tributa o total (aporte + lucro)."
+  },
+  {
+    "question": "Qual o objetivo do 'Hedge' no mercado de derivativos?",
+    "options": ["Maximizar o lucro com alavancagem.", "Proteger uma posição contra variações adversas de preço.", "Arbitrar preços entre bolsas.", "Especular sobre a queda do dólar."],
+    "correctIndex": 1,
+    "category": "Derivativos",
+    "explanation": "Hedge é uma operação de seguro/proteção de preço."
+  },
+  {
+    "question": "O Código de Distribuição da ANBIMA exige que o Suitability identifique:",
+    "options": ["Apenas a renda do cliente.", "Objetivo, situação financeira e conhecimento do investidor.", "Somente o prazo do investimento.", "Apenas o CPF e endereço."],
+    "correctIndex": 1,
+    "category": "Ética",
+    "explanation": "Os três pilares do Suitability são: Objetivo, Situação Financeira e Conhecimento/Experiência."
+  },
+  {
+    "question": "No regime Progressivo de Previdência, a alíquota na fonte no momento do resgate é de:",
+    "options": ["0%.", "15% como antecipação.", "27,5% fixo.", "Depende do prazo."],
+    "correctIndex": 1,
+    "category": "Previdência",
+    "explanation": "No progressivo, retém-se 15% na fonte e o ajuste final ocorre na declaração de IR anual."
+  },
+  {
+    "question": "Fundos Multimercados podem investir em quais ativos?",
+    "options": ["Apenas Renda Fixa.", "Apenas Ações.", "Mistura de vários mercados (juros, câmbio, ações).", "Apenas Títulos Públicos."],
+    "correctIndex": 2,
+    "category": "Fundos",
+    "explanation": "Multimercados têm política livre para atuar em diversas classes de ativos e derivativos."
+  },
+  {
+    "question": "O PIB (Produto Interno Bruto) mede:",
+    "options": ["A riqueza acumulada de um país.", "A soma de todos os bens e serviços finais produzidos no país.", "O saldo da balança comercial.", "A dívida pública total."],
+    "correctIndex": 1,
+    "category": "Economia",
+    "explanation": "PIB é um indicador de fluxo da produção de um período determinado."
+  },
+  {
+    "question": "LCI e LCA são isentas de IR para qual público?",
+    "options": ["Pessoa Jurídica apenas.", "Pessoa Física apenas.", "Ambos PJ e PF.", "Somente investidores institucionais."],
+    "correctIndex": 1,
+    "category": "Renda Fixa",
+    "explanation": "A isenção de IR para LCI/LCA é um incentivo exclusivo para Pessoas Físicas residentes no país."
+  },
+  {
+    "question": "Qual órgão é responsável por fiscalizar e regular o mercado de capitais (bolsa e ações)?",
+    "options": ["Banco Central (BCB).", "Comissão de Valores Mobiliários (CVM).", "Tesouro Nacional.", "SUSEP."],
+    "correctIndex": 1,
+    "category": "Sistema Financeiro",
+    "explanation": "CVM regula o mercado de valores mobiliários; BCB regula o mercado monetário e bancário."
+  },
+  {
+    "question": "Na lavagem de dinheiro, a etapa de 'Integração' consiste em:",
+    "options": ["Mandar o dinheiro para o exterior.", "Fazer depósitos fracionados.", "Trazer o dinheiro de volta à economia com aparência lícita.", "Misturar dinheiro limpo com sujo na origem."],
+    "correctIndex": 2,
+    "category": "Ética/PLD",
+    "explanation": "As 3 fases são: Colocação, Ocultação e Integração (quando o dinheiro 'limpo' volta ao sistema)."
+  }
+]
